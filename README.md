@@ -1,4 +1,4 @@
-# pi-session-notes
+# pi-tldr-was-taken
 
 A [pi](https://pi.dev) extension that generates lean session summaries and injects them into new sessions for context continuity.
 
@@ -13,7 +13,7 @@ A [pi](https://pi.dev) extension that generates lean session summaries and injec
 ### Quick install (recommended)
 
 ```bash
-pi install npm:pi-session-notes
+pi install npm:pi-tldr-was-taken
 ```
 
 Then restart pi or run `/reload`.
@@ -21,7 +21,7 @@ Then restart pi or run `/reload`.
 ### Install from GitHub
 
 ```bash
-pi install git:github.com/shreyashp77/pi-session-notes
+pi install git:github.com/shreyashp77/pi-tldr-was-taken
 ```
 
 Then restart pi or run `/reload`.
