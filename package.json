@@ -1,10 +1,19 @@
 {
   "name": "pi-tldr-was-taken",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A pi extension that generates lean session notes and injects them into new sessions for context continuity",
-  "keywords": ["pi-package", "extension", "session", "notes", "context", "tldr"],
+  "keywords": [
+    "pi-package",
+    "extension",
+    "session",
+    "notes",
+    "context",
+    "tldr"
+  ],
   "pi": {
-    "extensions": ["./extensions"]
+    "extensions": [
+      "./extensions"
+    ]
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",
