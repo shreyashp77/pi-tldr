@@ -1,0 +1,13 @@
+{
+  "name": "pi-session-notes",
+  "version": "1.0.0",
+  "description": "A pi extension that generates lean session notes and injects them into new sessions for context continuity",
+  "keywords": ["pi-package", "extension", "session", "notes", "context"],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
